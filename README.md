@@ -1,4 +1,7 @@
-![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b)
+  <div align="center">
+
+ »✿◡ ![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b) ◡✿«
+  <div align="center">
 
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
  
