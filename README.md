@@ -1,10 +1,4 @@
-
-<p align="center">
-  ⚡⚙️ <code>[</code> $\color{#ef4444}{\text{System}}$ $\color{#f87171}{\text{online.}}$ $\color{#f1f5f9}{\text{Sparks}}$ $\color{#38bdf8}{\text{stable.}}$ $\color{#0ea5e9}{\text{Always}}$ $\color{#0284c7}{\text{watching.}}$ <code>]</code> ⚙️⚡
-</p>
-
-
- <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
+<p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
  
 <p align="center">  # The Omniverse System [This updates occasionally]
 </br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
