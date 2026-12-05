@@ -1,4 +1,4 @@
-Stalkers![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b)
+![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b)
 
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
  
