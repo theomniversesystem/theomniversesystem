@@ -47,8 +47,9 @@ Many of the pony skins and character designs you see in-game are non-canon and e
 <p align="center"> Common areas to find us in are at the TF zone in either the 18+ Server or the Safe Server. Most Fronters are: Megatron, Starscream, Soundwave, Shockwave, Unicron, Knock Out, Sentinel Prime, OCs. If you see those pony skins used, it implies they're fronting.
 </br> We pretty often sit with a friend or a few of them, but most of the time you will definitely see this other person with us. But at some point, you may also see us sitting alone somewhere.
 <p align="center"> </br> ──────────── ⋆⋅☆⋅⋆ ──────────── 
+
 <p align="center"> # Some basic interacting #
-<p align="center"> </br> Transformers is our main interest. We also enjoy most other TF Media, as well as different kinds of movies, games, books, etc. So feel free to ask about them!
+</br> Transformers is our main interest. We also enjoy most other TF Media, as well as different kinds of movies, games, books, etc. So feel free to ask about them!
 </br> Each headmate is a different person, of course. You may befriend some of the headmates, but it does not mean that they are all also friends with you, and they may be unaware you're friends in the game. Most of the time, it is preferred that you ask to add us/them as friends in-game!
 
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
