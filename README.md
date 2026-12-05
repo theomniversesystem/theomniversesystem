@@ -1,7 +1,7 @@
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
-<p align="center">![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b)
-</p>
+![](https://komarev.com/ghpvc/?username=theomniversesystem&color=1d193b)
+
  
 <p align="center">  # The Omniverse System [This updates occasionally]
 </br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
