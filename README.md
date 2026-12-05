@@ -3,12 +3,9 @@
   ⚡⚙️ <code>[</code> $\color{#ef4444}{\text{System}}$ $\color{#f87171}{\text{online.}}$ $\color{#f1f5f9}{\text{Sparks}}$ $\color{#38bdf8}{\text{stable.}}$ $\color{#0ea5e9}{\text{Always}}$ $\color{#0284c7}{\text{watching.}}$ <code>]</code> ⚙️⚡
 </p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=terratronics-sys&label=Profile%20Views&color=c44f48&style=flat" style="border-radius: 999px;" />
-</div>
 
  <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
-<img width="1138" height="223" alt="image" src="https://github.com/user-attachments/assets/c27235a1-0ea4-47f9-98ca-e7ca1670a624" />
+
  ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘ </pre>
  
 <p align="center">  # The Omniverse System [This updates occasionally]
@@ -61,8 +58,9 @@ Many of the pony skins and character designs you see in-game are non-canon and e
 <p align="center"> # Some basic interacting #
 <p align="center"> </br> Transformers is our main interest. We also enjoy most other TF Media, as well as different kinds of movies, games, books, etc. So feel free to ask about them!
 </br> Each headmate is a different person, of course. You may befriend some of the headmates, but it does not mean that they are all also friends with you, and they may be unaware you're friends in the game. Most of the time, it is preferred that you ask to add us/them as friends in-game!
+
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
-<img width="1138" height="223" alt="image" src="https://github.com/user-attachments/assets/8253e5f1-c7d1-4d5f-bfdb-fa6eb41357b4" />
+
 ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
 
