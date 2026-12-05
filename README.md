@@ -5,8 +5,6 @@
 
 
  <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
-
- ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘ </pre>
  
 <p align="center">  # The Omniverse System [This updates occasionally]
 </br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
