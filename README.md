@@ -11,28 +11,15 @@
 <img width="1138" height="223" alt="image" src="https://github.com/user-attachments/assets/c27235a1-0ea4-47f9-98ca-e7ca1670a624" />
  ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘ </pre>
  
-<p align="center">  # TerraTronics-PonyTown [This updates occasionally]
-</br> ☆ We are a Heavily Fictive System with: AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], quite a few disorders.
+<p align="center">  # The Omniverse System [This updates occasionally]
+</br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
+⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention but we aren't. 
+We have 𝐃𝐈𝐃 and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is a YouTube channel ran // managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔
+⚠︎ We appreciate your understanding and patience regarding variations in communication style. 
+We are a Heavily Fictive System with AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], quite a few disorders.
 </br> ☆o Bodily Age: 20 o☆
 </br> Interaction Boundary Notice: If the headmate currently fronting happens to be your F/O, please maintain appropriate boundaries and do not treat them as such. Please remember that they are an autonomous member of our system, not the actual fictional character from your personal dynamics or shipping preferences. To prevent anyone from feeling uncomfortable, please refrain from engaging with them in a romantic, intimate, or overly familiar way.
-<div align="center"> <details>
-    <summary><b>Frequent (and possible) fronters:</b> </summary>
-    <br>
-    Megatron<br>
-    Optimus Prime<br>
-    Starscream<br>
-    Soundwave<br>
-    Shockwave<br>
-    Dorothy Malto<br>
-    Thrash Malto<br>
-    Twitch Malto<br>
-    Hashtag Malto<br>
-    Unicron<br>
-    Megabite<br>
-    Nightspark<br>
-    Highground<br>
-  </details>
-</p>
+
 <p align="center"> ──────────── ⋆⋅☆⋅⋆ ──────────── 
 </br> Fronting shifts can happen instantly and without warning. If we suddenly drop out of a conversation, change our typing style completely, or seem to lose track of what we were talking about, a switch likely just occurred. Please give us a moment to ground ourselves and get caught up. There are times when a headmate who is currently at the front genuinely cannot recall a conversation or plan made by someone else yesterday. If we ask you to repeat yourself or provide context, it is not because we don't care; it's just a regular system boundary. If we don't swap ponies immediately when a switch happens, it is mainly due to the suddenness of it and confusion.
 <p align="center"> Energy depletion and burnout are shared. If the system goes quiet or responses become shorter, it is a sign of a collective low battery, not a personal slight. Sudden silence means we are recalibrating. If we disappear mid-conversation, it is almost always due to sudden overstimulation, an internal shift, or a forced dissociation. We are not discarding the chat; our processing units just temporarily hit a wall.
@@ -77,34 +64,5 @@ Many of the pony skins and character designs you see in-game are non-canon and e
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 <img width="1138" height="223" alt="image" src="https://github.com/user-attachments/assets/8253e5f1-c7d1-4d5f-bfdb-fa6eb41357b4" />
 ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
-
-<p align="center"> <img width="200" height="201" alt="image" src="https://github.com/user-attachments/assets/f761cdcd-c58a-467f-b838-752dd14a97f6" />
-
-<p align="center">
-  <b>🎵 Favorite System-Wide Songs 🎵</b>
-  <br><br>
-  • <a href="https://open.spotify.com/track/3UEnF6y5tyHVtMzldS3svp">Everything Black</a> – Unlike Pluto, Mike Taylor, UP+MT<br>
-  • <a href="https://open.spotify.com/track/770TASLWFIJlwJrRMPWdaI">Terrible Things</a> – AXIE<br>
-  • <a href="https://open.spotify.com/track/1I6sx82iLyF7iCD5CaeFBR">You are what you fear in me.</a> – Banshee<br>
-  • <a href="https://open.spotify.com/track/1Q98DdOmQlFrIaldR4MOVl">Birth of Venus</a> – Banshee<br>
-  • <a href="https://open.spotify.com/track/5HlRJ3ZIO1fOPXqKNAWrmT">Driving with My Darling</a> – And One<br>
-  • <a href="https://open.spotify.com/track/7sNXaphSgUY1poyDVjsYkN">Exorcism</a> – CreepP <br>
-  • <a href="https://open.spotify.com/track/4Urf0gTYkomC3yQeDJJZc5?si=ad36a2594ca6413d">Play My Way</a> – Jakeneutron, Blair Greene-Osakom Neelz<br>
-  • <a href="https://open.spotify.com/track/0xVSc4Gvf5ua1yb96Ku5D2?si=e62d8ae2dfbf487b">Run Rabbit</a> - Mollie Elizabeth<br>
-  • <a href="https://open.spotify.com/track/22FniXvTKV9IC6IhxCpYve?si=94e81c5e5c42457d">Hello Kitty</a> - Jazmin Bean<br>
-    • <a href="https://open.spotify.com/track/7Gxf7hWyHaQjCTXtqOkNNV?si=78e7e76c149a4b1d">No Longer You</a> - Epic the musical - Jorge Rivera-Herrans, Mason Olshavsky
-
-
-</p>
-  
-<p align="center">
-  ✧· <code>[</code> $\color{#991b1b}{\text{Frequencies}}$ $\color{#7f1d1d}{\text{fading...}}$ $\color{#334155}{\text{core}}$ $\color{#0369a1}{\text{temp}}$ $\color{#1e40af}{\text{nominal.}}$ $\color{#172554}{\text{💤}}$ <code>]</code> ·✧
-</p>
-
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31pejfyiltzozqug3bkcnxlyae5y&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31pejfyiltzozqug3bkcnxlyae5y&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=true">
-  </a>
-</p>
 
 
