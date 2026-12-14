@@ -7,15 +7,14 @@
  
 <p align="center">  # The Omniverse System [This updates occasionally]
 </br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
-⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention, but we aren't. 
-We have 𝐃𝐈𝐃, and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is an account run// managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔ This is a MEDICAL DIAGNOSIS.
+</br> ⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention, but we aren't. 
+</br> We have 𝐃𝐈𝐃, and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is an account run// managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔ This is a MEDICAL DIAGNOSIS.
 </br> ⚠︎ We appreciate your understanding and patience regarding variations in communication style. 
 </br> We are a Heavily Fictive System with AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], and quite a few disorders.
 </br> ☆o Bodily Age: 20 o☆
-</br> Interaction Boundary Notice: If the headmate currently fronting happens to be your F/O, please maintain appropriate boundaries and do not treat them as such. Please remember that they are an autonomous member of our system, not the actual fictional character from your personal dynamics or shipping preferences. To prevent anyone from feeling uncomfortable, please refrain from engaging with them in a romantic, intimate, or overly familiar way.
-
+</br> Interaction Boundary Notice: If the headmate currently fronting is your F/O, please maintain appropriate boundaries and don't treat them as such. Please remember that they are an autonomous member of our system, not the actual fictional character from your personal dynamics or shipping preferences. To prevent anyone from feeling uncomfortable, please refrain from engaging with them in a romantic, intimate, or overly familiar way.
 <p align="center"> ──────────── ⋆⋅☆⋅⋆ ──────────── 
-</br> Fronting shifts can happen instantly and without warning. If we suddenly drop out of a conversation, change our typing style completely, or seem to lose track of what we were talking about, a switch likely just occurred. Please give us a moment to ground ourselves and get caught up. There are times when a headmate who is currently at the front genuinely cannot recall a conversation or plan made by someone else yesterday. If we ask you to repeat yourself or provide context, it is not because we don't care; it's just a regular system boundary. If we don't swap ponies immediately when a switch happens, it is mainly due to the suddenness of it and confusion.
+</br> Fronting shifts can happen instantly and without warning. If we suddenly drop out of a conversation, change our typing style completely, or seem to lose track of what we were talking about, a switch likely just occurred. Please give us a moment to ground ourselves and get caught up. There are times when a headmate who is currently at the front genuinely cannot recall a conversation or plan made by someone else yesterday. If we ask you to repeat yourself or provide context, it is not because we don't care; it's just a regular system boundary. If we don't swap ponies immediately when a switch happens, it is mainly because it's sudden and confusing.
 <p align="center"> Energy depletion and burnout are shared. If the system goes quiet or responses become shorter, it is a sign of a collective low battery, not a personal slight. Sudden silence means we are recalibrating. If we disappear mid-conversation, it is almost always due to sudden overstimulation, an internal shift, or a forced dissociation. We are not discarding the chat; our processing units just temporarily hit a wall.
 </br> Because processing social cues can vary wildly depending on who is at the front, passive-aggressiveness or subtle hinting easily gets lost or causes systemic anxiety. If there is an issue, please tell us plainly so we can address it together
 
@@ -49,7 +48,7 @@ Many of the pony skins and character designs you see in-game are non-canon and e
 
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 
-<p align="center"> Common areas to find us in are at the TF zone in either the 18+ Server or the Safe Server. Most Fronters are: Megatron, Starscream, Soundwave, Shockwave, Unicron, Knock Out, Sentinel Prime, OCs. If you see those pony skins used, it implies they're fronting.
+<p align="center"> Common areas to find us are in the TF zone in either the 18+ Server or the Safe Server. Most Fronters are: Megatron, Starscream, Soundwave, Shockwave, Unicron, Knock Out, Sentinel Prime, OCs. If you see those pony skins used, it implies they're fronting.
 </br> We pretty often sit with a friend or a few of them, but most of the time you will definitely see this other person with us. But at some point, you may also see us sitting alone somewhere.
 <p align="center"> </br> ──────────── ⋆⋅☆⋅⋆ ──────────── 
 
@@ -58,5 +57,3 @@ Many of the pony skins and character designs you see in-game are non-canon and e
 </br> Each headmate is a different person, of course. You may befriend some of the headmates, but it does not mean that they are all also friends with you, and they may be unaware you're friends in the game. Most of the time, it is preferred that you ask to add us/them as friends in-game!
 
 <p align="center"> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
-
-
