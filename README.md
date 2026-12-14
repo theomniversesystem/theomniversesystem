@@ -7,8 +7,8 @@
  
 <p align="center">  # The Omniverse System [This updates occasionally]
 </br> ☆ 𝙷𝚎𝚢 𝚝𝚑𝚎𝚛𝚎! 
-⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention but we aren't. 
-We have 𝐃𝐈𝐃 and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is a account ran // managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔
+⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention, but we aren't. 
+We have 𝐃𝐈𝐃, and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is an account run// managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔ This is a MEDICAL DIAGNOSIS.
 </br> ⚠︎ We appreciate your understanding and patience regarding variations in communication style. 
 </br> We are a Heavily Fictive System with AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], quite a few disorders.
 </br> ☆o Bodily Age: 20 o☆
