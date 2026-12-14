@@ -10,7 +10,7 @@
 ⚠︎ People are gonna say we are 𝐟𝐚𝐤𝐢𝐧𝐠 this or doing this for attention, but we aren't. 
 We have 𝐃𝐈𝐃, and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is an account run// managed by a 𝙿𝙻𝚄𝚁𝙰𝙻 𝚂𝚈𝚂𝚃𝙴𝙼. ✔ This is a MEDICAL DIAGNOSIS.
 </br> ⚠︎ We appreciate your understanding and patience regarding variations in communication style. 
-</br> We are a Heavily Fictive System with AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], quite a few disorders.
+</br> We are a Heavily Fictive System with AuDHD, Amnesia, Insomnia, Anxiety, Depression, Schizophrenia, Bipolar disorder, Dissociative Identity Disorder [obviously], and quite a few disorders.
 </br> ☆o Bodily Age: 20 o☆
 </br> Interaction Boundary Notice: If the headmate currently fronting happens to be your F/O, please maintain appropriate boundaries and do not treat them as such. Please remember that they are an autonomous member of our system, not the actual fictional character from your personal dynamics or shipping preferences. To prevent anyone from feeling uncomfortable, please refrain from engaging with them in a romantic, intimate, or overly familiar way.
 
@@ -20,7 +20,7 @@ We have 𝐃𝐈𝐃, and we are 𝐏𝐥𝐮𝐫𝐚𝐥. This is an account ru
 </br> Because processing social cues can vary wildly depending on who is at the front, passive-aggressiveness or subtle hinting easily gets lost or causes systemic anxiety. If there is an issue, please tell us plainly so we can address it together
 
 <p align="center"> On Discord, headmates use designated proxy tags when typing. On Pony Town, we speak directly as the active pony! Feel free to whisper us in Pony Town, but please understand if our response is slow during blurry or tired fronting moments. </p>
-</br> Pony Town Maps/Servers: You can usually find us on the 18+ Server around the casual Transformers Area (far right on the map, by a lake after leaving spawn, nearby the mines // right of the bakery, near the path leading up to the mountains), or when we aren't there, we may be occasionally in our Party Island with other friends/party members.
+</br> Pony Town Maps/Servers: You can usually find us on the Safe Server around the casual Transformers Area, or when we aren't there, we may be occasionally in our Party Island with other friends/party members, or we are occasionally on the 18+ Server at the Transformers Area.
 Many of the pony skins and character designs you see in-game are non-canon and entirely our own custom interpretations. These skins are directly adapted from our own pre-existing 3D models, original concept art, personal visual headcanons, and custom system artwork, rather than strictly following layouts from official or canon source media.
 <p align="center"> ──────────── ⋆⋅☆⋅⋆ ──────────── 
 </br> 🛑 DNI List
